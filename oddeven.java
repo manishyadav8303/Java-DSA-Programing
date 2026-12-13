@@ -12,4 +12,4 @@ public class oddeven {
         bitmanuplating(3);
         bitmanuplating(56);
     }
-}////nbh
+}
