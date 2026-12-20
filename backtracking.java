@@ -21,5 +21,5 @@ public class backtracking {
         changevalue(arr, 0, 1);
         printarr(arr);
     }
-}
+}////
 
